@@ -1,0 +1,10 @@
+fetch for first time
+php artisan coins:update-prices
+
+fetch every 2 min
+php artisan schedule:work 
+
+for mailables
+php artisan queue:work
+
+QR code is in the mailable when creating new acc etc.
